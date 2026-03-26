@@ -1,0 +1,21 @@
+{
+    "faah.customSoundPath": "\"C:\\Users\\ss265\\Downloads\\WhatsApp Audio 2026-03-03 at 1.13.59 PM.mpeg\"",
+    "accessibility.signals.lineHasError": {
+        "sound": "on"
+    },
+    "accessibility.signals.codeActionTriggered": {
+        "sound": "on"
+    },
+    "accessibility.signals.lineHasWarning": {
+        "sound": "on"
+    },
+    "accessibility.signals.taskFailed": {
+        "sound": "on"
+    },
+    "accessibility.signals.terminalBell": {
+        "sound": "on"
+    },
+    "accessibility.signals.terminalCommandFailed": {
+        "sound": "on"
+    }
+}
